@@ -1,0 +1,6 @@
+# NumPy 1.x is sufficient here and avoids binary compatibility surprises in
+# existing Conda environments that may contain extensions built before NumPy 2.
+numpy>=1.26,<2
+python-dotenv>=1.0,<2
+sentence-transformers>=3.0,<6
+openai>=1.0,<3
